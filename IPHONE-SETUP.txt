@@ -1,0 +1,1 @@
+Publish all files in this folder to an HTTPS static host, such as GitHub Pages. Open the published URL in Safari on iPhone. Tap Share, Add to Home Screen, then Add. Open the installed app online once and allow assets to cache before trying offline. No Apple developer account required. Offline storage may be cleared by iOS.
